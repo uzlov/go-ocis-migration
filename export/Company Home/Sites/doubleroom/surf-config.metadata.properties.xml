@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE properties SYSTEM "http://java.sun.com/dtd/properties.dtd">
+<properties>
+	<entry key="type">cm:folder</entry>
+	<entry key="aspects">cm:indexControl,cm:auditable,sys:referenceable,sys:localized,sys:hidden</entry>
+	<entry key="cm:creator">admin</entry>
+	<entry key="cm:modifier">admin</entry>
+	<entry key="sys:cascadeIndexControl">false</entry>
+	<entry key="cm:created">2024-11-28T02:18:23.569+00:00</entry>
+	<entry key="sys:store-protocol">workspace</entry>
+	<entry key="sys:clientVisibilityMask">0</entry>
+	<entry key="sys:cascadeHidden">false</entry>
+	<entry key="sys:store-identifier">SpacesStore</entry>
+	<entry key="cm:isIndexed">false</entry>
+	<entry key="sys:clientControlled">false</entry>
+	<entry key="cm:name">surf-config</entry>
+	<entry key="cm:isContentIndexed">true</entry>
+	<entry key="sys:locale">en_US</entry>
+	<entry key="cm:modified">2024-11-28T02:18:23.569+00:00</entry>
+</properties>

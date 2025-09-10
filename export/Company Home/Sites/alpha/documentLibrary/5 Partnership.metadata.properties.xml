@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE properties SYSTEM "http://java.sun.com/dtd/properties.dtd">
+<properties>
+	<entry key="type">cm:folder</entry>
+	<entry key="aspects">cm:auditable,sys:referenceable,sys:localized</entry>
+	<entry key="cm:creator">admin</entry>
+	<entry key="cm:modifier">admin</entry>
+	<entry key="cm:created">2025-03-14T01:24:17.774+00:00</entry>
+	<entry key="cm:name">5 Partnership</entry>
+	<entry key="sys:store-protocol">workspace</entry>
+	<entry key="sys:store-identifier">SpacesStore</entry>
+	<entry key="sys:locale">en</entry>
+	<entry key="cm:modified">2025-03-14T01:24:17.774+00:00</entry>
+</properties>

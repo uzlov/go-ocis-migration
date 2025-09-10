@@ -1,0 +1,92 @@
+# config.yaml
+share:
+  spaceNameFormat: "initiative - %s"
+  spacePermission: spaceViewer
+  spaceURIFormat: "https://ocis.owncloud.test/files/spaces/project/%s"
+  spacePermissionsPerGroups:
+    sig.employee: spaceEditor
+    sig.vendor: spaceViewer
+  defaultInitiativeDirectoriesTree:
+    internal-project:
+      - 1 Legal
+      - 2 Finance
+      - 3 Management
+      - 4 Production
+      - 5 Partnership
+    pre-sales:
+      - 1 Legal
+      - 2 Requirements
+      - 3 Sales proposal
+    program:
+      - 1 Legal
+      - 2 Finance
+      - 3 Management
+      - 4 Production
+      - 5 Partnership
+    project:
+      - 1 Legal
+      - 2 Finance
+      - 3 Management
+      - 4 Production
+      - 5 Partnership
+    training:
+      - 1 Legal
+      - 2 Finance
+      - 3 Management
+      - 4 Production
+      - 5 Partnership
+  # Maps role names to their UUIDs.
+  shareOwncloudOcisRoles:
+    # Default roles
+    viewer: b1e2218d-eef8-4d4c-b82d-0f1a1b48f3b5
+    editor: fb6c3e19-e378-47e5-b277-9732f9de6e21
+    fileEditor: 2d00ce52-1fc2-4dbc-8b95-a73b73395f5a
+    uploader: 1c996275-f1c9-4e71-abdf-a42f6495e960
+    spaceViewer: a8d5fe5e-96e3-418d-825b-534dbdf22b99
+    spaceEditor: 58c63c02-1d89-4572-916a-870abc5a1b7d
+    manager: 312c0871-5ef7-4b3a-85b6-0e4074c64049
+    # Additional roles
+    secureViewer: aa97fe03-7980-45ac-9e50-b325749fd7e6
+    spaceEditorWithoutVersions: 3284f2d5-0070-4ad8-ac40-c247f7c1fb27
+    denied: 63e64e19-8d43-42ec-a738-2b6af2610efa
+    editorWithVersions: 0911d62b-1e3f-4778-8b1b-903b7e4e8476
+    fileEditorWithVersions: b173329d-cf2e-42f0-a595-ee410645d840
+    viewerWithListGrants: d5041006-ebb3-4b4a-b6a4-7c180ecfb17d
+    editorWithListGrants: e8ea8b21-abd4-45d2-b893-8d1546378e9e
+    fileEditorWithListGrants: c1235aea-d106-42db-8458-7d5610fb0a67
+
+# Migration configuration for Alfresco to OCIS migration
+migration:
+  entity: site
+  source_path: "export/Company Home/Sites"
+  skip_extensions:
+    - ".metadata.properties.xml"
+  batch_size: 10 # Users to process in parallel
+  dry_run: false # Test mode without actual changes
+  skip_directories:
+    - "surf-config"
+  flatten_tree_directories:
+    - "documentLibrary"
+    - "Test-flatten"
+
+  # File handling
+  max_file_size: "100MB"
+  supported_formats: ["pdf", "doc", "docx", "jpg", "png", "txt"]
+
+  # Error handling
+  continue_on_error: true
+  max_retries: 3
+  retry_delay: 5 # seconds
+
+# GitLab connection settings for dynamic site kind detection
+gitlab:
+  host: "https://gitlab.com"
+  basic_auth_base64: "basic_auth_hash"
+  private_token: "private_token"
+  include_members: true  # Enable individual member invitations
+
+# OCIS connection settings (can override defaults)
+ocis:
+  host: "ocis.owncloud.test"
+  username: "username"
+  password: "password"
